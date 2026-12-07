@@ -1,6 +1,6 @@
 cask "playpets" do
-  version "1.10.2"
-  sha256 "83e1bae285bd3cdaebc85bc54dfdc792f51115e9d60e30d5fb2e446d689be5c6"
+  version "1.10.3"
+  sha256 "2f0f3622c6b4c2721051d806ed130b8c7e66fd8307c69122a3e526fefce7ca27"
 
   url "https://github.com/gaerae/playpets/releases/download/v#{version}/PlayPets_#{version}_macos-universal.dmg"
   name "PlayPets"
